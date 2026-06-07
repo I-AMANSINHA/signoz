@@ -1,0 +1,10 @@
+# Commands to use
+
+- python3 -m venv .name
+- source .name/bin/activate
+- pip install --upgrade pip
+- pip install requests
+- npm install express
+- vim package.json - and update the local ip
+- npm start
+
